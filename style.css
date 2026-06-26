@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0b1d3a;
+  color: #f2f2f2;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  background: #08152b;
+  border-bottom: 3px solid #ffd700;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #ffd700;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  background: #ffd700;
+  color: #08152b;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+main#bracket {
+  display: flex;
+  overflow-x: auto;
+  padding: 30px 20px;
+  gap: 40px;
+  align-items: stretch;
+}
+
+.round {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 20px;
+  min-width: 220px;
+}
+
+.round-title {
+  text-align: center;
+  font-weight: bold;
+  color: #ffd700;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.match {
+  display: flex;
+  flex-direction: column;
+  background: #142a52;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #25406f;
+}
+
+.team {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #25406f;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team:last-child {
+  border-bottom: none;
+}
+
+.team input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #f2f2f2;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.team.winner {
+  background: #1f7a3d;
+  font-weight: bold;
+}
+
+.team.tbd {
+  color: #8a93a6;
+  font-style: italic;
+  cursor: default;
+}
+
+.team:not(.tbd):hover {
+  background: #1d3766;
+}
+
+footer {
+  text-align: center;
+  padding: 10px 20px 25px;
+  color: #b7bfd0;
+  font-size: 0.9rem;
+}
